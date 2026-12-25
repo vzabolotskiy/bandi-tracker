@@ -246121,39 +246121,39 @@
  "source_status": {
   "assegni": {
    "error": "no result list on page (no title)",
-   "last_fail": "2026-12-24T12:28:52+00:00",
+   "last_fail": "2026-12-25T12:14:22+00:00",
    "last_ok": "2026-12-21T12:59:34+00:00"
   },
   "contratti": {
    "error": "no result list on page (no title)",
-   "last_fail": "2026-12-24T12:28:52+00:00",
+   "last_fail": "2026-12-25T12:14:22+00:00",
    "last_ok": "2026-12-21T12:59:34+00:00"
   },
   "incarichi": {
    "error": "no result list on page (no title)",
-   "last_fail": "2026-12-24T12:28:52+00:00",
+   "last_fail": "2026-12-25T12:14:22+00:00",
    "last_ok": "2026-12-21T12:59:34+00:00"
   },
   "postdoc": {
    "error": "no result list on page (no title)",
-   "last_fail": "2026-12-24T12:28:52+00:00",
+   "last_fail": "2026-12-25T12:14:22+00:00",
    "last_ok": "2026-12-21T12:59:34+00:00"
   },
   "prof": {
    "error": "no result list on page (no title)",
-   "last_fail": "2026-12-24T12:28:52+00:00",
+   "last_fail": "2026-12-25T12:14:22+00:00",
    "last_ok": "2026-12-21T12:59:34+00:00"
   },
   "rtd": {
    "error": "no result list on page (no title)",
-   "last_fail": "2026-12-24T12:28:52+00:00",
+   "last_fail": "2026-12-25T12:14:22+00:00",
    "last_ok": "2026-12-21T12:59:34+00:00"
   },
   "tecno": {
    "error": "no result list on page (no title)",
-   "last_fail": "2026-12-24T12:28:52+00:00",
+   "last_fail": "2026-12-25T12:14:22+00:00",
    "last_ok": "2026-12-21T12:59:34+00:00"
   }
  },
- "updated": "2026-12-24T12:28:52+00:00"
+ "updated": "2026-12-25T12:14:22+00:00"
 }
